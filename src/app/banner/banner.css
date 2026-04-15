@@ -1,5 +1,5 @@
 .home {
-   
+
     font-family: Arial, Helvetica, sans-serif;
     font-size: 20px;
     font-weight: bold;
@@ -10,60 +10,92 @@
     justify-content: center;
 }
 
-.laranja{
+.laranja {
     color: #F69F71;
     font-size: 20px;
-    
-}
-
-.seção2::after{
- content: "";
-    display: inline-block;
-    width: 20px;
-    height: 20px;
-     background-image: url('/assets/img/seta-nomes.png');
-     background-size: contain;
-    background-repeat: no-repeat;
-    transform: translateY(3px);
-    
 
 }
 
-.seção3::after{
+.seção2::after {
     content: "";
     display: inline-block;
     width: 20px;
     height: 20px;
-     background-image: url('/assets/img/seta-nomes.png');
-     background-size: contain;
+    background-image: url('/assets/img/seta.png');
+    background-size: contain;
     background-repeat: no-repeat;
     transform: translateY(3px);
+
+
 }
 
-.seção4::after{
-   content: "";
+.seção3::after {
+    content: "";
     display: inline-block;
     width: 20px;
     height: 20px;
-     background-image: url('/assets/img/seta-nomes.png');
-     background-size: contain;
+    background-image: url('/assets/img/seta.png');
+    background-size: contain;
     background-repeat: no-repeat;
     transform: translateY(3px);
 }
 
-.seção5::after{
- content: "";
+.seção4::after {
+    content: "";
     display: inline-block;
     width: 20px;
     height: 20px;
-     background-image: url('/assets/img/seta-nomes.png');
-     background-size: contain;
+    background-image: url('/assets/img/seta.png');
+    background-size: contain;
     background-repeat: no-repeat;
     transform: translateY(3px);
 }
 
-.banner{
+.seção5::after {
+    content: "";
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-image: url('/assets/img/seta.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    transform: translateY(3px);
+}
+
+.banner-img {
+    position: relative;
+    position: relative;
     width: 100%;
-    height: auto;
-    background-size: cover;
+    display: block;
+    height: 100%; 
+    overflow: hidden;
+    margin-top: 0;
+}
+
+.texto-banner {
+    position: absolute;
+    top: 20%;
+    left: 60%;
+    transform: -50%;
+    color: black;
+ 
+}
+
+.texto-um {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: lighter;
+    font-size: 43px;
+   
+}
+
+.texto-dois {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: bold;
+    font-size: 96px;
+    display: flex;
+    justify-content: center;
+
+
 }
